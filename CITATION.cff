@@ -1,0 +1,60 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: SLaM
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Andrew P.
+    family-names: Lawrence
+    email: andrew.lawrence.13@au.af.edu
+    affiliation: Air Force Institute of Technology
+    orcid: 'https://orcid.org/0000-0002-4549-7052'
+  - given-names: Morten E.
+    family-names: Nielsen
+    affiliation: DHI
+    orcid: 'https://orcid.org/0000-0002-4599-2985'
+identifiers:
+  - type: doi
+    value: 10.1234/x
+    description: TBD
+  - type: url
+    value: 'https://TBD'
+repository-code: 'https://github.com/andplaw/SLaM_Public#'
+abstract: >-
+  This code combines several computational methods to
+  produce a robust meshfree multilevel PDE solver for
+  unfitted node sets. The present work incorporates Lagrange
+  multiplier enforced boundary conditions, allowing for the
+  interior node sets to remain independent of the boundary.
+  This is particularly advantageous in systems where the
+  boundary might be evolving in time, as the interior node
+  set may then be defined as a subset of a much larger
+  background node set. Points from the background node set
+  may then be included or excluded according to the evolving
+  boundary without having to fit the nodes at each time
+  step. Similarly, multilevel operators along moving
+  boundaries must change. To minimize the number of
+  multilevel operators to be recomputed, a domain
+  decomposition method is introduced. The multilevel method
+  operates on an unchanging core node set while the
+  near-boundary domain is solved by a direct method. The
+  results of applying this method to time-independent PDEs
+  demonstrate the $\bigO(N)$ cost of the multilevel method
+  while maintaining the expected RBF-FD high convergence
+  rates. Although the case of moving boundaries is not
+  written in this code, the examples which are included
+  serve to demonstrate the viability of this combined method
+  for future applications to time-dependent problems.
+keywords:
+  - high-order
+  - RBF-FD
+  - Meshfree
+  - PDE
+  - Unfitted
+  - Lagrange Multipliers
+  - Multi-level
+  - Domain Decomposition
